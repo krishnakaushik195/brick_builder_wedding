@@ -1,0 +1,7 @@
+/* TEAM */
+Designed & Developed by Kaushik AI Labs — https://www.kaushikailabs.com
+
+/* SITE */
+Demo: Sushmitha & Anant — Built Brick by Brick (design concept)
+Standards: HTML5, CSS3, vanilla JavaScript
+Artwork: original SVG brick models and mosaic (not affiliated with any toy brand); photos from Wikimedia Commons (see credits section)
